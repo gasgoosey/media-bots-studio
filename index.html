@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Media Bots Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, plain, trustworthy legal memo
+   IDEA: a well-set policy document
+   PICTURE: the document itself; a clean contents row
+   COLOUR and TYPE: black on white, one ink-blue accent; Source Serif 4 headings, Inter body
+   LAYOUT: single 720px column, sticky section links above 900px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#16181b,#e9eaec);--mute:light-dark(#5b6168,#a3a9b0);--rule:light-dark(#e3e5e8,#2a2e33);--acc:light-dark(#1d4ed8,#8fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px)}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,48px);margin:0 0 10px}
+h2{font-size:30px;margin:56px 0 8px;padding-top:24px;border-top:1px solid var(--rule)}
+h3{font-size:19px;margin:28px 0 6px}
+.lede{font-size:18px;color:var(--mute);margin:0 0 24px;max-width:62ch}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;padding:12px 0;border-block:1px solid var(--rule);background:var(--bg)}
+nav a{color:var(--acc);text-decoration:none;font-weight:600;padding:10px 0}
+nav a:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2}}
+a{color:var(--acc)}
+.meta{font-size:14px;color:var(--mute)}
+.note{border-left:3px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+ul{padding-left:1.2em}li{margin:4px 0}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+html{scroll-padding-top:72px}
+</style></head><body><div class="wrap">
+<h1>Media Bots Studio</h1>
+<p class="lede">A small creative studio that runs a set of clearly labelled, AI-generated virtual creators on social media, and the software that publishes their content.</p>
+<p class="meta">Last updated December 6, 2026 · Contact: mediacontact100@proton.me</p>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms of service</a><a href="#contact">Contact</a></nav>
+
+<h2 id="about">About</h2>
+<p>Media Bots Studio operates fictional virtual creators: Mira Vale (fashion and lifestyle), Jade Okafor (fitness and wellness), Céline Aurelle (luxury lifestyle) and Kai Circuit (technology and gaming). None of them is a real person. Every profile states that the creator is AI-generated, and posts use each platform's AI-content label where one is offered.</p>
+<p>Our internal tool, Media Bots Manager, schedules and publishes these creators' own posts to their own accounts through official platform APIs (TikTok, YouTube, Instagram), and reads basic performance statistics for those posts. It does not post to anyone else's account and does not send messages, follows, likes or comments on anyone's behalf.</p>
+
+<h2 id="privacy">Privacy policy</h2>
+<h3>Who this covers</h3>
+<p>This policy covers Media Bots Manager and the accounts it connects to. The only accounts connected are the studio's own creator accounts. We do not offer sign-in to the public.</p>
+<h3>Data we access</h3>
+<ul>
+<li>Basic account information for the connected creator account (account ID, username, display name, avatar).</li>
+<li>Permission to upload and publish videos and photos to that account.</li>
+<li>Statistics for the account's own posts (views, likes, comments, shares) and follower counts.</li>
+</ul>
+<h3>How we use it</h3>
+<p>Only to publish the creator's content, confirm it was published, and measure how it performs so we can plan future posts. We do not use platform data for advertising, profiling of other users, or any purpose unrelated to running the creator account.</p>
+<h3>Storage and security</h3>
+<p>Access tokens and statistics are stored on the studio's own computer. Tokens are encrypted at rest. Nothing is sold, rented or shared with third parties. We do not collect personal data about viewers, followers or other platform users.</p>
+<h3>Retention and deletion</h3>
+<p>Data is kept while the account is connected. Disconnecting an account in Media Bots Manager, or revoking access in the platform's settings, deletes its tokens; post statistics are deleted within 30 days of a request. To ask for deletion, email the address below.</p>
+<h3>Children</h3>
+<p>Our tool and content are not directed at children under 13, and we do not knowingly collect data from them.</p>
+<h3>Changes</h3>
+<p>If this policy changes, the date at the top of this page will change.</p>
+
+<h2 id="terms">Terms of service</h2>
+<p class="note">Media Bots Manager is an internal tool used only by Media Bots Studio to manage its own creator accounts.</p>
+<h3>Use</h3>
+<p>The tool may be used only with accounts the studio owns, in line with each platform's terms, community guidelines and developer policies. It must not be used for spam, fake engagement, impersonation or to evade platform limits.</p>
+<h3>Content</h3>
+<p>All content is original, AI-generated material created for the studio's fictional characters and is labelled as AI-generated. The studio is responsible for what it publishes. Sponsored posts are disclosed using each platform's branded-content tools.</p>
+<h3>No warranty</h3>
+<p>The tool is provided as is, without warranties of any kind. The studio is not liable for indirect or consequential losses arising from its use.</p>
+<h3>Platform rights</h3>
+<p>Nothing in these terms limits the rights of TikTok, Google/YouTube or Meta under their own terms. Access may be revoked by the studio or the platform at any time.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Questions, data requests or concerns: mediacontact100@proton.me (<a href="mailto:mediacontact100@proton.me">email us</a>).</p>
+<footer>© 2026 Media Bots Studio. Virtual creators shown on our channels are fictional and AI-generated.</footer>
+</div></body></html>
